@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistem Pemindah Tenaga Mobil</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="hero">
+    <div>
+      <h1>Sistem Pemindah Tenaga Mobil</h1>
+      <p>
+        Media pembelajaran interaktif otomotif yang membahas sistem pemindah tenaga
+        dan sistem kemudi mobil secara lengkap, visual, dan mudah dipahami.
+      </p>
+      <button class="btn" onclick="scrollMateri()">Mulai Belajar</button>
+    </div>
+  </div>
+</header>
+
+<section id="materi">
+  <h2>10 Materi Sistem Pemindah Tenaga Mobil</h2>
+
+  <div class="materi-grid">
+
+    <div class="card">
+      <h3>1. Pengertian Sistem Pemindah Tenaga</h3>
+      <p>
+        Sistem pemindah tenaga adalah rangkaian komponen kendaraan yang berfungsi
+        menyalurkan tenaga dari mesin ke roda penggerak sehingga kendaraan dapat bergerak.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>2. Fungsi Sistem Pemindah Tenaga</h3>
+      <p>
+        Sistem ini berfungsi mengatur torsi, kecepatan kendaraan, memungkinkan
+        kendaraan bergerak maju dan mundur, serta menjaga kestabilan saat berbelok.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>3. Kopling (Clutch)</h3>
+      <p>
+        Kopling berfungsi menghubungkan dan memutuskan tenaga mesin ke transmisi
+        agar perpindahan gigi berlangsung halus tanpa merusak komponen.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>4. Transmisi Manual</h3>
+      <p>
+        Transmisi manual memungkinkan pengemudi mengatur perpindahan gigi secara langsung
+        untuk mendapatkan torsi dan kecepatan optimal.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>5. Transmisi Otomatis</h3>
+      <p>
+        Transmisi otomatis memindahkan gigi secara otomatis sesuai kondisi kendaraan
+        sehingga meningkatkan kenyamanan berkendara.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>6. Poros Propeller</h3>
+      <p>
+        Poros propeller menyalurkan tenaga dari transmisi ke diferensial,
+        terutama pada kendaraan penggerak roda belakang.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>7. Differential</h3>
+      <p>
+        Differential memungkinkan roda kiri dan kanan berputar dengan kecepatan berbeda
+        saat kendaraan berbelok.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>8. Final Drive</h3>
+      <p>
+        Final drive memperbesar torsi sebelum diteruskan ke roda sehingga kendaraan
+        mampu membawa beban dan menanjak.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>9. Sistem Penggerak (FWD, RWD, AWD)</h3>
+      <p>
+        FWD menggerakkan roda depan, RWD roda belakang, sedangkan AWD menggerakkan
+        seluruh roda untuk traksi maksimal.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>10. Hubungan Pemindah Tenaga dan Kemudi</h3>
+      <p>
+        Sistem pemindah tenaga dan sistem kemudi bekerja bersama untuk menjaga
+        kestabilan, kontrol arah, dan kenyamanan berkendara.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>Latihan Soal</h2>
+
+  <div class="quiz">
+    <p><b>1. Fungsi utama kopling adalah …</b></p>
+    <button class="btn" onclick="jawab(1, 'A')">A. Menambah kecepatan</button><br><br>
+    <button class="btn" onclick="jawab(1, 'B')">B. Menghubungkan dan memutus tenaga mesin</button><br><br>
+    <button class="btn" onclick="jawab(1, 'C')">C. Mengurangi panas mesin</button>
+    <p id="hasil1"></p>
+  </div>
+
+  <div class="quiz">
+    <p><b>2. Transmisi otomatis memindahkan gigi berdasarkan …</b></p>
+    <button class="btn" onclick="jawab(2, 'A')">A. Keinginan pengemudi</button><br><br>
+    <button class="btn" onclick="jawab(2, 'B')">B. Kondisi kecepatan dan beban </button><br><br>
+    <button class="btn" onclick="jawab(2, 'C')">C. Suara mesin</button>
+    <p id="hasil2"></p>
+  </div>
+
+  <div class="quiz">
+    <p><b>3. Apa fungsi differential?</b></p>
+    <button class="btn" onclick="jawab(3, 'A')">A. Menstabilkan ban</button><br><br>
+    <button class="btn" onclick="jawab(3, 'B')">B. Mendinginkan mesin</button><br><br>
+    <button class="btn" onclick="jawab(3, 'C')">C. Membiarkan roda berputar berbeda saat belok</button>
+    <p id="hasil3"></p>
+  </div>
+
+  <div class="quiz">
+    <p><b>4. Poros propeller menyalurkan tenaga dari …</b></p>
+    <button class="btn" onclick="jawab(4, 'A')">A. Kopling ke mesin</button><br><br>
+    <button class="btn" onclick="jawab(4, 'B')">B. Transmisi ke differential</button><br><br>
+    <button class="btn" onclick="jawab(4, 'C')">C. Ban ke roda</button>
+    <p id="hasil4"></p>
+  </div>
+
+  <div class="quiz">
+    <p><b>5. Final drive berfungsi untuk …</b></p>
+    <button class="btn" onclick="jawab(5, 'A')">A. Memperbesar torsi</button><br><br>
+    <button class="btn" onclick="jawab(5, 'B')">B. Mengurangi tenaga</button><br><br>
+    <button class="btn" onclick="jawab(5, 'C')">C. Menambah olah suara</button>
+    <p id="hasil5"></p>
+  </div>
+
+  <div class="quiz">
+    <p><b>6. Sistem FWD artinya …</b></p>
+    <button class="btn" onclick="jawab(6, 'A')">A. Front Wheel Drive</button><br><br>
+    <button class="btn" onclick="jawab(6, 'B')">B. Four Wheel Drive</button><br><br>
+    <button class="btn" onclick="jawab(6, 'C')">C. Fast Wheel Drive</button>
+    <p id="hasil6"></p>
+  </div>
+
+  <div class="quiz">
+    <p><b>7. Transmisi manual dikendalikan oleh …</b></p>
+    <button class="btn" onclick="jawab(7, 'A')">A. Komputer</button><br><br>
+    <button class="btn" onclick="jawab(7, 'B')">B. Tuas persneling</button><br><br>
+    <button class="btn" onclick="jawab(7, 'C')">C. Kabel rem</button>
+    <p id="hasil7"></p>
+  </div>
+
+  <div class="quiz">
+    <p><b>8. Sistem pemindah tenaga membantu kendaraan …</b></p>
+    <button class="btn" onclick="jawab(8, 'A')">A. Terbang</button><br><br>
+    <button class="btn" onclick="jawab(8, 'B')">B. Bergerak</button><br><br>
+    <button class="btn" onclick="jawab(8, 'C')">C. Tersendat</button>
+    <p id="hasil8"></p>
+  </div>
+
+  <div class="quiz">
+    <p><b>9. Kopling digunakan saat …</b></p>
+    <button class="btn" onclick="jawab(9, 'A')">A. Mesin mati</button><br><br>
+    <button class="btn" onclick="jawab(9, 'B')">B. Mengganti gigi</button><br><br>
+    <button class="btn" onclick="jawab(9, 'C')">C. Mengisi bahan bakar</button>
+    <p id="hasil9"></p>
+  </div>
+
+  <div class="quiz">
+    <p><b>10. Differential penting saat …</b></p>
+    <button class="btn" onclick="jawab(10, 'A')">A. Belok</button><br><br>
+    <button class="btn" onclick="jawab(10, 'B')">B. Rem</button><br><br>
+    <button class="btn" onclick="jawab(10, 'C')">C. Parkir</button>
+    <p id="hasil10"></p>
+  </div>
+</section>
+
+  </div>
+<section>
+  <h2>Video Pembelajaran Sistem Kemudi dan Pemindah Tenaga</h2>
+  <div class="video-grid">
+
+
+    <iframe src="https://www.youtube.com/embed/0zdcWihlbSY"
+      title="Video Tambahan 1" allowfullscreen></iframe>
+
+    <iframe src="https://www.youtube.com/embed/o1ED4FQjDGk"
+      title="Video Tambahan 2" allowfullscreen></iframe>
+  </div>
+</section>
+
+
+  </div>
+</section>
+
+<footer>
+  <p>Media Pembelajaran Otomotif | HTML • CSS • JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
